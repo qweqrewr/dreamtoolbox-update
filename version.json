@@ -1,6 +1,7 @@
 {
   "version": "V2.1.2",
-  "url": "https://dreamtoolbox.lanzouu.com/b01jtnmlah",
-  "sha256": "F9E3EF4A130EA26F05997BE0744CE7D27A5AA5ED5E9CF5BAD989586A20ED028E",
-  "notes": "下载密码：4ptg。打开蓝奏云分享页下载 梦幻工具箱v2.1.1.zip，解压后覆盖旧的 梦幻工具箱.exe 即可。"
+  "url": "https://github.com/qweqrewr/dreamtoolbox-update/releases/download/v2.1.2/mhxytoolsv2.1.2.exe",
+  "sha256": "49C5195B453977C7CC99BBE3C18E37F466B420D2BF7965322DACB3958D4D8A6A",
+  "backup": "https://dreamtoolbox.lanzouu.com/b01jtnmlah",
+  "notes": "下载密码：4ptg（仅备用下载页需要）。直链为主程序 exe，软件会自动下载并替换；直链下载失败时会提示打开蓝奏云手动下载。"
 }
