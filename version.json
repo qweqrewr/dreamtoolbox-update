@@ -1,7 +1,7 @@
 {
     "version":  "V2.1.5",
-    "url":  "https://github.com/qweqrewr/dreamtoolbox-update/releases/download/v2.1.5/v2.1.5.exe",
-    "sha256":  "A3CCA50710205F79BF40B1DF5D93C07F4DC17E097F913F33165FF283A672FD0E",
+    "url":  "https://dreamtoolbox-update-1577171225.cos.ap-shanghai.myqcloud.com/dreamtoolbox/%E6%A2%A6%E5%B9%BB%E8%A5%BF%E6%B8%B8%E5%B7%A5%E5%85%B7%E7%AE%B1v2.1.5.exe",
+    "sha256":  "D7DCF9D708C8DF333D5176EF0BF0303423E00469867BC6F9A40975F4B4B66D9A",
     "backup":  "https://dreamtoolbox.lanzouu.com/b01jtnmlah",
     "notes":  "V2.1.5：增加关闭按钮选项功能、优化 CPU 占用率过高的问题、增加图色门控功能。下载密码：4ptg（仅备用下载页需要）。直链为主程序 exe，软件会自动下载并替换；直链下载失败时会提示打开蓝奏云手动下载。"
 }
