@@ -1,7 +1,7 @@
 {
-    "version":  "V2.1.5",
-    "url":  "https://dreamtoolbox-update-1577171225.cos.ap-shanghai.myqcloud.com/dreamtoolbox/%E6%A2%A6%E5%B9%BB%E8%A5%BF%E6%B8%B8%E5%B7%A5%E5%85%B7%E7%AE%B1v2.1.5.exe",
-    "sha256":  "D7DCF9D708C8DF333D5176EF0BF0303423E00469867BC6F9A40975F4B4B66D9A",
+    "version":  "V2.1.6",
+    "url":  "https://dreamtoolbox-update-1577171225.cos.ap-shanghai.myqcloud.com/dreamtoolbox/%E6%A2%A6%E5%B9%BB%E8%A5%BF%E6%B8%B8%E5%B7%A5%E5%85%B7%E7%AE%B1v2.1.6.exe",
+    "sha256":  "CCE994279AEFBA69E261E54EE8102184E9194FB72B3358D812EA4B220FD83A43",
     "backup":  "https://dreamtoolbox.lanzouu.com/b01jtnmlah",
-    "notes":  "V2.1.5：增加关闭按钮选项功能、优化 CPU 占用率过高的问题、增加图色门控功能。下载密码：4ptg（仅备用下载页需要）。直链为主程序 exe，软件会自动下载并替换；直链下载失败时会提示打开蓝奏云手动下载。"
+    "notes":  "V2.1.6：增加窗口上方显示十二时辰和倒计时，当前时辰高亮显示，对应游戏时间机制、优化功能，删除攻略站。下载密码：4ptg（仅备用下载页需要）。直链为主程序 exe，软件会自动下载并替换；直链下载失败时会提示打开蓝奏云手动下载。"
 }
