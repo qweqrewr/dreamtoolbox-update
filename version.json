@@ -1,7 +1,8 @@
 {
-    "version":  "V2.1.7",
-    "url":  "https://dreamtoolbox-update-1577171225.cos.ap-shanghai.myqcloud.com/dreamtoolbox/%E6%A2%A6%E5%B9%BB%E8%A5%BF%E6%B8%B8%E5%B7%A5%E5%85%B7%E7%AE%B1v2.1.7.exe",
-    "sha256":  "790F497371E71FEEBF3CD8C94E92CDF11BC759D6003879CCE815523B0FC0B0C8",
+    "version":  "V2.1.8",
+    "url":  "https://dreamtoolbox-update-1577171225.cos.ap-shanghai.myqcloud.com/dreamtoolbox/%E6%A2%A6%E5%B9%BB%E8%A5%BF%E6%B8%B8%E5%B7%A5%E5%85%B7%E7%AE%B1v2.1.8.exe",
+    "sha256":  "DE5AEBB4735F1527C07889B7199BBAA1577FE49A3C92D8AB9B28136AC4445A84",
     "backup":  "https://dreamtoolbox.lanzouu.com/b01jtnmlah",
-    "notes":  "V2.1.7：修复自动更新服务器被封禁时只报一串错误的问题，可直接打开备用下载页、修复记账、挖图、跑环、场景数据读取失败时可能覆盖原存档的问题、答题题库恢复纯本地离线，不再联网抓取题库、加强授权与内置组件校验，修复开发模式可被空文件绕过反调试、优化更新下载超时时间与设置保存的可靠性、自动更新完成后直接把程序文件名换成新版本号。下载密码：4ptg（仅备用下载页需要）。直链为主程序 exe，软件会自动下载并替换；直链下载失败时会提示打开蓝奏云手动下载。"
+    "notes":  "V2.1.8：填写卡密点「激活」后自动联网核销并绑定本机，激活成功即可永久使用，无需再手动粘贴注册码、优化整体使用体验与运行流畅度、修复已知问题。下载密码：4ptg（仅备用下载页需要）。直链为主程序 exe，软件会自动下载并替换；直链下载失败时会提示打开蓝奏云手动下载。",
+    "sig":  "u8LedT6B4cebQApTsEI+k07pnGjfyFM7iMKXNLaDJxaM0h/hEw8bvydHdu8A4nKBGBL4Zc5uQ15THck4wMAeZg=="
 }
