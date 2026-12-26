@@ -1,7 +1,7 @@
 {
-    "version":  "V2.1.6",
-    "url":  "https://dreamtoolbox-update-1577171225.cos.ap-shanghai.myqcloud.com/dreamtoolbox/%E6%A2%A6%E5%B9%BB%E8%A5%BF%E6%B8%B8%E5%B7%A5%E5%85%B7%E7%AE%B1v2.1.6.exe",
-    "sha256":  "CCE994279AEFBA69E261E54EE8102184E9194FB72B3358D812EA4B220FD83A43",
+    "version":  "V2.1.7",
+    "url":  "https://dreamtoolbox-update-1577171225.cos.ap-shanghai.myqcloud.com/dreamtoolbox/%E6%A2%A6%E5%B9%BB%E8%A5%BF%E6%B8%B8%E5%B7%A5%E5%85%B7%E7%AE%B1v2.1.7.exe",
+    "sha256":  "ABE7D9FE378BC5F926F92C1A56968E3D9EAE384F99C1CBFA3F59A90FC4A3852F",
     "backup":  "https://dreamtoolbox.lanzouu.com/b01jtnmlah",
-    "notes":  "V2.1.6：增加窗口上方显示十二时辰和倒计时，当前时辰高亮显示，对应游戏时间机制、优化功能，删除攻略站。下载密码：4ptg（仅备用下载页需要）。直链为主程序 exe，软件会自动下载并替换；直链下载失败时会提示打开蓝奏云手动下载。"
+    "notes":  "V2.1.7：修复自动更新服务器被封禁时只报一串错误的问题，可直接打开备用下载页、修复记账、挖图、跑环、场景数据读取失败时可能覆盖原存档的问题、答题题库恢复纯本地离线，不再联网抓取题库、加强授权与内置组件校验，修复开发模式可被空文件绕过反调试、优化更新下载超时时间与设置保存的可靠性、移除帮助页使用视频入口与内嵌视频，视频改为独立分发、更新成功后明确提示当前版本，说明自动更新不会改文件名。下载密码：4ptg（仅备用下载页需要）。直链为主程序 exe，软件会自动下载并替换；直链下载失败时会提示打开蓝奏云手动下载。"
 }
