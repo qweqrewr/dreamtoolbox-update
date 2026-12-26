@@ -1,8 +1,8 @@
 {
     "version":  "V2.1.8",
     "url":  "https://dreamtoolbox-update-1577171225.cos.ap-shanghai.myqcloud.com/dreamtoolbox/%E6%A2%A6%E5%B9%BB%E8%A5%BF%E6%B8%B8%E5%B7%A5%E5%85%B7%E7%AE%B1v2.1.8.exe",
-    "sha256":  "DE5AEBB4735F1527C07889B7199BBAA1577FE49A3C92D8AB9B28136AC4445A84",
+    "sha256":  "E3DF00934F8C7C5F364376CC9F5E246082D0EEEF089F2FF373468061BB6FB107",
     "backup":  "https://dreamtoolbox.lanzouu.com/b01jtnmlah",
     "notes":  "V2.1.8：填写卡密点「激活」后自动联网核销并绑定本机，激活成功即可永久使用，无需再手动粘贴注册码、优化整体使用体验与运行流畅度、修复已知问题。下载密码：4ptg（仅备用下载页需要）。直链为主程序 exe，软件会自动下载并替换；直链下载失败时会提示打开蓝奏云手动下载。",
-    "sig":  "u8LedT6B4cebQApTsEI+k07pnGjfyFM7iMKXNLaDJxaM0h/hEw8bvydHdu8A4nKBGBL4Zc5uQ15THck4wMAeZg=="
+    "sig":  "xNv5GIW9fqwM52EKHUAMCyfdHIvzg79qabHDHEYGHzlVkvwtE9h9e3yKFQdYkjfNQ4y3vvmbOj1ekwcCLi/RWw=="
 }
